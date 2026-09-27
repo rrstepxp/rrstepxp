@@ -1,6 +1,6 @@
 # Hi, I'm Roshane Stephenson
 
-**Information Security, Trust & Safety, GRC, and data analysis.** I work where technical analysis meets governance—using data to identify patterns, assess risk, and support decisions involving privacy, third-party risk, responsible AI, ethics, and technology policy.
+**Information Security, Trust & Safety, GRC, and data analysis.** I work where technical analysis meets governance, using data to identify patterns, assess risk, and support decisions involving privacy, third-party risk, responsible AI, ethics, and technology policy.
 
 I hold a BS in Information Technology, magna cum laude, from Northeastern University. I'm an incoming graduate student in Northwestern University's MS in Technology, People, and Policy, a hybrid program in Evanston, IL.
 
