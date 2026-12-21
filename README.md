@@ -1,61 +1,52 @@
 # Hi, I'm Roshane Stephenson
 
-**Information Security, Trust & Safety, GRC, and data analysis.** I work where technical analysis meets governance, using data to identify patterns, assess risk, and support decisions involving privacy, third-party risk, responsible AI, ethics, and technology policy.
+I build AI-assisted workflows that automate cybersecurity risk work. I write LLM prompts, build Copilot Studio agents, and set up reporting automation that turns manual, repetitive reviews into fast, repeatable processes. I'm an AI Cybersecurity Senior Associate in Information Security Risk Management at State Street.
 
-I hold a BS in Information Technology, magna cum laude, from Northeastern University. I'm an incoming graduate student in Northwestern University's MS in Technology, People, and Policy, a hybrid program in Evanston, IL.
+My background combines prompt engineering, AI agent development, and data analysis with security risk management and AI governance. I care about the automation working, and also about the governance around it holding up.
 
-My interests center on **Trust & Safety, privacy risk, third-party risk, responsible AI and ethics, GRC, and data-driven decision-making.**
+## What I build
 
-My approach to risk problems is practical: identify what actually needs attention, separate signal from noise, prioritize the highest-risk cases, and give people the information they need to act.
-
-## What I work with
-
-- **SQL** for querying, structuring, and analyzing relational data
-- **Python** (pandas, scikit-learn, scipy) for data analysis and modeling
-- **R** for statistical analysis, exception detection, and reporting
-- **Data analysis** for identifying patterns, anomalies, trends, and risk signals
-- **GRC frameworks:** NIST CSF, NIST AI RMF, NIST 800-53
-- **Privacy:** GDPR, CCPA, privacy risk, and data protection
-- **Responsible AI & Ethics:** AI governance, evaluation, risk, and human-centered decision-making
-- **Trust & Safety:** risk detection, prioritization, and human review workflows
-
-## In practice
-
-In my current role, I analyze compliance and risk data across 900+ vendor records against NIST standards, map security controls, and support privacy, third-party risk, audit readiness, and enterprise governance work.
-
-I've also built AI-assisted workflows and survey-analysis agents in Copilot Studio to streamline reviews that previously required weeks of manual work.
-
-That combination of hands-on technical work and governance experience shapes how I approach responsible AI, GRC, privacy, and Trust & Safety: understanding both the systems and the decisions built around them.
+- **LLM prompts for triage and classification.** I write prompts that sort security assessments by root cause and separate mandatory-control blockers from inactive owners.
+- **AI agents.** I designed and prototyped a Microsoft Copilot Studio agent that analyzes uploaded assessment exports, automates survey reviews, and flags potential security control gaps.
+- **Reusable reporting prompts.** I built Claude and Copilot prompts that cut weekly report prep to about 30 minutes and reduced manager reporting time by about 90%.
+- **Compliance analysis at scale.** I analyze compliance and risk data across 900+ vendor records against NIST standards, map security controls, and support privacy, third-party risk, and audit readiness work.
+- **Dashboards and metrics.** I developed a Power BI overdue-risk dashboard with executive and owner views, and rebuilt an encryption key risk indicator (KRI) to restore accurate, audit-ready metrics.
 
 ## Featured projects
 
-### [TheraBar SQL Database](https://github.com/rrstepxp/therabar-sql) — SQL
+**[Risk Score Recalibration](https://github.com/rrstepxp/risk-survey-scoring-model)**: LLM prompts and Monte Carlo
+I used LLM prompts to compare five scoring models across 2,000 synthetic applications, then stress-tested them with Monte Carlo simulation. High-risk ratings fell from 76% to 43%, and false alarms dropped from 2 in 5 to 1 in 20.
 
-A normalized MySQL database built from scratch with four related tables, enforced integrity through keys and constraints, and queries covering joins, filtering, sorting, and aggregation.
+**[Overdue Survey Triage](https://github.com/rrstepxp/overdue-survey-triage)**: LLM and NIST 800-53
+An LLM prompt that classifies 500 synthetic overdue security surveys by root cause, mapped to NIST 800-53. It comes with a report workbook and a leadership deck. It took the review from weeks to about an hour.
 
-The project demonstrates the relational data foundations needed for reliable analysis, reporting, and risk decision-making.
+**[Clinical Trial Outcome Modeling](https://github.com/rrstepxp/clinical-trial-ml)**: Python and scikit-learn
+A full data science pipeline on a real clinical trial dataset. I found 929 duplicate patient records that were inflating results, guarded against target leakage, and compared logistic regression and decision-tree models.
 
-### [Clinical Trial Outcome Modeling](https://github.com/rrstepxp/clinical-trial-ml) — Python
+**[Compliance Triage Across a Store Network](https://github.com/rrstepxp/shelf-space-compliance)**: R
+A z-score model that ranks 113 stores for review, so a compliance team checks the highest-risk locations first.
 
-A full data science pipeline built on a real clinical trial dataset.
+**[TheraBar Relational Database](https://github.com/rrstepxp/therabar-sql)**: SQL and MySQL
+A normalized schema with keys and constraints that reject invalid records, plus queries covering joins, filtering, and aggregation.
 
-The project focuses on analytical discipline: identifying a hidden patient-level data issue, guarding against target leakage, and comparing logistic regression and decision-tree models using precision, recall, and AUC.
+## Tools and skills
 
-### [Shelf-Space Compliance](https://github.com/rrstepxp/shelf-space-compliance) — R
+- **AI and automation:** prompt engineering, LLM automation (Claude, Copilot, ChatGPT Enterprise), Copilot Studio agents
+- **Data:** SQL (MySQL), Python (pandas, scikit-learn), R, Jupyter, RStudio, Power BI, advanced Excel
+- **Platforms:** Azure, ServiceNow, Jira
+- **Governance and frameworks:** NIST AI RMF, NIST CSF, NIST 800-53, EU AI Act, ISO 27001, SOC 2, SOX, GDPR, CCPA, HIPAA
+- **Risk:** security metrics, KRIs, data validation, root-cause analysis, triage, anomaly detection
 
-Turns a raw store-data extract into a ranked list of locations that are off plan so a compliance team can focus on the cases that matter most instead of reviewing every location.
+## Education and certifications
 
-The project uses peer-relative baselines, statistical signals, and ranked human-review queues—the same general analytical pattern used across risk, compliance, and Trust & Safety workflows.
+- **Northwestern University:** MS, Technology, People & Policy (hybrid), starting Fall 2027
+- **Northeastern University:** BS, Information Technology, magna cum laude
+- **Certifications:** ISC2 CC, Azure AZ-900, MIT Sloan *AI: Implications for Business Strategy*, Northeastern Applied AI
 
 ## Currently
 
-Sharpening my **SQL, Python, data analysis, AI governance, privacy, and GRC** skills while pursuing the **CIPP/US and AIGP** certifications.
-
-I'm particularly interested in work at the intersection of:
-
-**Trust & Safety • Data Analysis • GRC • Privacy Risk • Responsible AI & Ethics • Technology Policy**
+Sharpening my AI automation, prompt engineering, and data skills while pursuing the CIPP/US and AIGP certifications.
 
 ## Reach me
 
-- [LinkedIn](https://linkedin.com/in/rshne)
-- Email: rr.stephenson@outlook.com
+[LinkedIn](https://linkedin.com/in/rshne) · [roshanestephenson.com](https://roshanestephenson.com) · rr.stephenson@outlook.com
