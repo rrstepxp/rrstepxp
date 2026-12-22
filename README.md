@@ -23,7 +23,7 @@ An LLM prompt that classifies 500 synthetic overdue security surveys by root cau
 **[Bank Account Manager](https://github.com/rrstepxp/bank-account-manager)**: Java
 A command-line app that stores 10,000 accounts in a fixed-size random-access binary file, so any account loads with a single lookup. Shared classes, validated input, add, update, and delete, and automated tests on Mac, Windows, and Linux.
 
-**[CyberBite Consulting](https://github.com/rrstepxp/Cyber-Website-Signature-Assignment-)**: HTML, CSS, JavaScript ([live site](https://rrstepxp.github.io/Cyber-Website-Signature-Assignment-/))
+**[CyberBite Consulting](https://github.com/rrstepxp/Cyber-Website-Signature-Assignment)**: HTML, CSS, JavaScript ([live site](https://rrstepxp.github.io/Cyber-Website-Signature-Assignment/))
 A multi-page website for a fictional cybersecurity firm, with custom navigation, video, and a validated contact form.
 
 **[TheraBar Relational Database](https://github.com/rrstepxp/therabar-sql)**: SQL, MySQL
