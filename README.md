@@ -9,6 +9,7 @@ I also build software, from websites to Java programs and Python data pipelines.
 - **LLM prompts for triage and classification.** I write prompts that sort security assessments by root cause and separate mandatory-control blockers from inactive owners.
 - **AI agents.** I designed and prototyped a Microsoft Copilot Studio agent that analyzes uploaded assessment exports, automates survey reviews, and flags potential security control gaps.
 - **Reusable reporting prompts.** I built Claude and Copilot prompts that cut weekly report prep to about 30 minutes and reduced manager reporting time by about 90%.
+- **Software.** I build websites in HTML, CSS, and JavaScript, Java programs, SQL databases, and Python data pipelines. See the projects below.
 - **Compliance analysis at scale.** I analyze compliance and risk data across 900+ vendor records against NIST standards, map security controls, and support privacy, third-party risk, and audit readiness work.
 - **Dashboards and metrics.** I developed a Power BI overdue-risk dashboard with executive and owner views, and rebuilt an encryption key risk indicator (KRI) to restore accurate, audit-ready metrics.
 
