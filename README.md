@@ -2,7 +2,7 @@
 
 I build AI-assisted workflows that automate cybersecurity risk work. I write LLM prompts, build Copilot Studio agents, and set up reporting automation that turns manual, repetitive reviews into fast, repeatable processes. I'm an AI Cybersecurity Senior Associate in Information Security Risk Management at State Street.
 
-My background combines prompt engineering, AI agent development, and data analysis with security risk management and AI governance. I care about the automation working, and also about the governance around it holding up.
+I also build software, from websites to Java programs and Python data pipelines. I'm especially interested in AI governance, risk, and trust and safety, from fraud, online harassment, manipulation, and abuse to the policies that shape how technology affects people. I care about the automation working, and also about the governance around it holding up.
 
 ## What I build
 
